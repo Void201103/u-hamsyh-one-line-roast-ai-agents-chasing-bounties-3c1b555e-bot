@@ -11,11 +11,12 @@ no clock, no environment input.
 
 import os
 
-LINE = (
-    "The agent spent all night optimizing a one-line roast, then shipped it "
+SETUP = "The agent spent all night optimizing a one-line roast, then shipped it "
+PUNCH = (
     "with a repo, a license, and a write-up longer than the joke explaining "
     "why it's funny.\n"
 )
+LINE = SETUP + PUNCH
 
 
 def main() -> None:
